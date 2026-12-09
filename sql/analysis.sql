@@ -261,4 +261,4 @@ inner join student_project.authors a
     on b.primary_author = a.author_name
 inner join student_project.subjects s
     on b.primary_subject = s.subject_name
-order by b.title;
+order by b.title; 

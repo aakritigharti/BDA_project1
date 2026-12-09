@@ -19,7 +19,7 @@ The analysis uses Python, SQL, PostgreSQL, and Power BI to demonstrate a complet
 -Programming Language: Python
 -Data Extraction: Open Library API, Requests
 -Data Cleaning: Pandas, NumPy
--Data Visualization: Matplotlib, Seaborn
+-Data Visualization: Matplotlib 
 -Database: PostgreSQL
 -SQL Environment: DBeaver
 -Data Analysis: SQL, Python 
@@ -122,7 +122,7 @@ Open `notebook/book_analytics.ipynb` to explore the Python analysis.
 - Managing projects using Git and GitHub.
 
 Author
-Aakriti Gharti
+Er.Aakriti Gharti
 Computer Engineering Graduate
 
 GitHub: [aakritigharti](https://github.com/aakritigharti)
